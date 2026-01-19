@@ -1,9 +1,3 @@
-Here’s a **GitHub README-style page** you can drop straight into a repo.
-Tone: dry, slightly savage, engineer-humour, anti-hype.
-It *roasts AI gently* while making Leonata feel serious.
-
----
-
 # Leonata
 
 **The AI That Doesn’t Hallucinate, Lie, or Pretend to Be Smart**
