@@ -1,6 +1,6 @@
-# Leonata
+# The AI That Doesn’t Hallucinate, Lie, or Pretend to Be Smart
 
-**The AI That Doesn’t Hallucinate, Lie, or Pretend to Be Smart**
+****
 
 > Because missing one clause in a PDF shouldn’t cost you millions.
 
